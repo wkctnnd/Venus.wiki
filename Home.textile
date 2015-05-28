@@ -1,2 +1,6 @@
 
 Venus Engine
+1.Cross-Platform
+2.Advanced rendering
+3.Scene Management
+4.Occlusion culling
