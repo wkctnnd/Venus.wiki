@@ -1,0 +1,1 @@
+architecther support multicore
